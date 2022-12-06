@@ -25,7 +25,7 @@ This is how it works:
 * Step 3 - Take all the rules of these subsets having higher confidence than minimum confidence.
 * Step 4 - Sort the rules by decreasing lift.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/4.%20association_rule_learning/0.%20apriori.py) for an example of an Apriori model. This uses an amazing python script [apyori](https://github.com/ymoch/apyori) from ymoch.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/4.%20association_rule_learning/0.%20apriori.py) for an example of an Apriori model. This uses an amazing python script [apyori](https://github.com/ymoch/apyori) from ymoch.
 
 ```python
 # Training Apriori on the dataset

@@ -2,7 +2,7 @@ XGBoost is a piece of software with an algorithm that is used to increase your m
 
 The documentation and installation instructions can be found [here](https://xgboost.readthedocs.io/).
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/8.%20xgboost/xgboost.py) for an example of XGBoost. 
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/8.%20xgboost/xgboost.py) for an example of XGBoost. 
 
 ```python
 # Fitting XGBoost to the Training set

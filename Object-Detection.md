@@ -33,7 +33,7 @@ Sometimes there will be an object that is extremely large in the image and the S
 
 The Single Shot Detection uses a Convolutional Neural Network to break down the image into layers and will use it through the Multi-Box Concept to determine the ground truth's position. All of this is done within one Convolutional Neural Network.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/computer_vision/1.%20object_detection.py) for an example of object detection.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/computer_vision/1.%20object_detection.py) for an example of object detection.
 
 ```python
 # Defining a function that will do the detections

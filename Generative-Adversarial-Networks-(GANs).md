@@ -53,7 +53,7 @@ GANs can be used for the following:
 * Speech Generation
 * Face Ageing
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/computer_vision/2.%20generative_adversarial_networks.py) for an example of a Deep Convolutional GANs.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/computer_vision/2.%20generative_adversarial_networks.py) for an example of a Deep Convolutional GANs.
 
 ```python
 # Defining the generator

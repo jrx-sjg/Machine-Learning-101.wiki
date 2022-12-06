@@ -14,7 +14,7 @@ Feature Selecting allows you to select which independent variables you want to u
 ## Linear Discriminant Analysis (LDA)
 From the *n* independent variables of your dataset, LDA extracts *p* ≥ *n* new independent variables that separate the most classes of the dependent variable. LDA is a supervised model.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/6.%20dimensionality_reduction/0.%20linear_discriminant_analysis.py) for an example of a LDA. To make this use the [LinearDiscriminantAnalysis](http://scikit-learn.org/stable/modules/generated/sklearn.discriminant_analysis.LinearDiscriminantAnalysis.html) class from the Scikit-Learn library.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/6.%20dimensionality_reduction/0.%20linear_discriminant_analysis.py) for an example of a LDA. To make this use the [LinearDiscriminantAnalysis](http://scikit-learn.org/stable/modules/generated/sklearn.discriminant_analysis.LinearDiscriminantAnalysis.html) class from the Scikit-Learn library.
 
 ```python
 # Applying LDA
@@ -27,7 +27,7 @@ X_test= lda.transform(X_test)
 ## Principal Component Analysis (PCA)
 From the *m* independent variables of your dataset, PCA extracts *p* ≥ *m* new independent variables that explain the most variance of the dataset, regardless of the dependent variable. As the dependent variable is not considered, PCA is an unsupervised model.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/6.%20dimensionality_reduction/1.%20principal_component_analysis.py) for an example of a PCA. To make this use the [PCA](http://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html) class from the Scikit-Learn library.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/6.%20dimensionality_reduction/1.%20principal_component_analysis.py) for an example of a PCA. To make this use the [PCA](http://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html) class from the Scikit-Learn library.
 
 ```python
 # Applying PCA
@@ -43,7 +43,7 @@ explained_variance = pca.explained_variance_ratio_
 ## Kernel Principal Component Analysis (Kernel PCA)
 A kernelized version of PCA. This maps the data to a higher dimension using the kernel trick and extracts new principle components. This is commonly used for non-linear problems but makes the data linearly separable.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/6.%20dimensionality_reduction/2.%20kernel_pca.py) for an example of a Kernel PCA. To make this use the [KernelPCA](http://scikit-learn.org/stable/modules/generated/sklearn.decomposition.KernelPCA.html) class from the Scikit-Learn library.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/6.%20dimensionality_reduction/2.%20kernel_pca.py) for an example of a Kernel PCA. To make this use the [KernelPCA](http://scikit-learn.org/stable/modules/generated/sklearn.decomposition.KernelPCA.html) class from the Scikit-Learn library.
 
 ```python
 # Applying Kernel PCA

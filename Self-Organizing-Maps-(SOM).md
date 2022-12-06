@@ -35,7 +35,7 @@ The process of Self-Organizing Maps:
 * Step 9 - Repeat steps 1 to 5 and update the weights after each observation (Reinforcement Learning) or after a batch of 
            observations (Batch Learning), until the network converges to a point where the neighbourhood stops decreasing.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/deep_learning/1.%20unsupervised_networks/0.%20self_organizing_maps.py) for an example of a Self-Organizing Map.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/deep_learning/1.%20unsupervised_networks/0.%20self_organizing_maps.py) for an example of a Self-Organizing Map.
 
 ```python
 # Training the SOM

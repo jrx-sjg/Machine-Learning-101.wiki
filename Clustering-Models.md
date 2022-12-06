@@ -29,7 +29,7 @@ This is how it works:
 
 The more clusters you have, the smaller the distance will be.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/3.%20clustering/0.%20k_means.py) for an example of a k-means clustering. To make this use the [KMeans](http://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html) class from the Scikit-Learn library.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/3.%20clustering/0.%20k_means.py) for an example of a k-means clustering. To make this use the [KMeans](http://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html) class from the Scikit-Learn library.
 
 ```python
 # Using the Elbow Method to find the optimal number of clusters
@@ -69,7 +69,7 @@ Dendrograms are easy to decipher, you can simply calculate how many clusters the
 
 The longest distance of a horizontal line without it crossing any other lines is the optimal set of clusters to use for your model. Using the image as an example, 2 clusters would be the most optimal. 
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/3.%20clustering/1.%20hierarchical_clustering.py) for an example of a Hierarchical Clustering model. To make this use the [AgglomerativeClustering](http://scikit-learn.org/stable/modules/generated/sklearn.cluster.AgglomerativeClustering.html) class from the Scikit-Learn library.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/3.%20clustering/1.%20hierarchical_clustering.py) for an example of a Hierarchical Clustering model. To make this use the [AgglomerativeClustering](http://scikit-learn.org/stable/modules/generated/sklearn.cluster.AgglomerativeClustering.html) class from the Scikit-Learn library.
 
 ```python
 # Fit HC to dataset

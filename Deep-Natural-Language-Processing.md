@@ -111,7 +111,7 @@ The weights within the encoder are then calculated together to make a weighted s
 
 ![Attention Mechanism](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/nlp/attention-mechanism.png)
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/natural_language_processing/chatbot.py) for an example of a chatbot using tensorflow.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/natural_language_processing/chatbot.py) for an example of a chatbot using tensorflow.
 
 ```python
 ############### PART 2 - BUILDING THE SEQ2SEQ MODEL ###############

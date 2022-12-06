@@ -37,7 +37,7 @@ Through the training process, the RBM learns how to allocate its hidden nodes to
 
 ![RBM Genre & Movies](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/dl/rbm-genre.png)
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/deep_learning/1.%20unsupervised_networks/1.%20boltzmann_machines.py) for an example of a Restricted Boltzmann Machine.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/deep_learning/1.%20unsupervised_networks/1.%20boltzmann_machines.py) for an example of a Restricted Boltzmann Machine.
 
 ```python
 # Creating the architecture of the Neural Network

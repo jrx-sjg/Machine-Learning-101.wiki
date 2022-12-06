@@ -106,7 +106,7 @@ A step by step process of how ANNs are trained with Stochastic Gradient Descent 
 * Step 7 - When the whole training set passed through the ANN, that makes an epoch. Repeat all steps until the cost 
            function is optimal (create more epochs).
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/deep_learning/0.%20supervised_networks/0.%20artificial_neural_networks.py) for an example of an ANN being created in Keras.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/deep_learning/0.%20supervised_networks/0.%20artificial_neural_networks.py) for an example of an ANN being created in Keras.
 
 ```python
 #---------------------------------------------------------

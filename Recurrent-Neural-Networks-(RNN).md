@@ -67,7 +67,7 @@ http://colah.github.io/posts/2015-08-Understanding-LSTMs/
 
 ![LSTM](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/dl/lstm.png)
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/deep_learning/0.%20supervised_networks/2.%20recurrent_neural_network.py) for an example of a RNN.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/deep_learning/0.%20supervised_networks/2.%20recurrent_neural_network.py) for an example of a RNN.
 
 ```python
 # Part 2 - Building the RNN

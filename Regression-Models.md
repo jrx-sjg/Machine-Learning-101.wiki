@@ -26,7 +26,7 @@ This consists of 1 independent variable.
 
 * Constant - this is the expected mean value of the DV when the IV is equal to 0. This is also known as the intercept and is the starting point of the regression line in a graph.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/1.%20regression/0.%20linear/simple_linear_regression.py) for an example of a simple linear regression. To make a Linear Regression use the [LinearRegression](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html) class from the Scikit-Learn library.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/1.%20regression/0.%20linear/simple_linear_regression.py) for an example of a simple linear regression. To make a Linear Regression use the [LinearRegression](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LinearRegression.html) class from the Scikit-Learn library.
 
 ```python
 # Fitting Simple Linear Regression to the Training set
@@ -44,7 +44,7 @@ Same as a Simple Linear Regression but with more variables.
 
 ![Multiple Linear Regression](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/ml/multiple-linear-regression.png)
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/1.%20regression/0.%20linear/multiple_linear_regression.py) for an example of a multiple linear regression. This example uses backward elimination.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/1.%20regression/0.%20linear/multiple_linear_regression.py) for an example of a multiple linear regression. This example uses backward elimination.
 
 ```python
 # Fitting the Multiple Linear Regression to the Training set
@@ -119,7 +119,7 @@ This consists of the following:
 ## Polynomial Regression
 This is like the Multiple Linear Regression except it has independent variables with powers. This creates curved lines on a graph rather than straight ones.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/1.%20regression/1.%20non_linear/polynomial_regression.py) for an example of a polynomial regression comparing against a linear regression model. To make a Polynomial Regression use the [PolynomialFeatures](http://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.PolynomialFeatures.html) class from the Scikit-Learn library.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/1.%20regression/1.%20non_linear/polynomial_regression.py) for an example of a polynomial regression comparing against a linear regression model. To make a Polynomial Regression use the [PolynomialFeatures](http://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.PolynomialFeatures.html) class from the Scikit-Learn library.
 
 ```python
 # Fitting Polynomial Regression to the dataset
@@ -132,7 +132,7 @@ X_poly = poly_reg.fit_transform(X)
 ## Support Vector Regression (SVR)
 This is a fast and accurate way of using datasets, it learns quickly and is systematically improvable. Variants of SVR are used throughout science including Kriging and Gaussian Process (GP). SVR is a generalization of the Support Vector Machine (SVM) classification model.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/1.%20regression/1.%20non_linear/support_vector_regression.py) for an example of an SVR model. To make an SVR use the [SVR](http://scikit-learn.org/stable/modules/generated/sklearn.svm.SVR.html) class from the Scikit-Learn library.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/1.%20regression/1.%20non_linear/support_vector_regression.py) for an example of an SVR model. To make an SVR use the [SVR](http://scikit-learn.org/stable/modules/generated/sklearn.svm.SVR.html) class from the Scikit-Learn library.
 
 ```python
 # Fitting the SVR to the dataset
@@ -152,7 +152,7 @@ We fit a regression model to the target variable using each of the independent v
 
 ![Decision Tree Regression](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/ml/decision-tree-regression.png)
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/1.%20regression/1.%20non_linear/decision_tree_regression.py) for an example of a decision tree regression model. You can make a decision tree regression model by using the [DecisionTreeRegressor](http://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeRegressor.html) class from the Scikit-Learn library.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/1.%20regression/1.%20non_linear/decision_tree_regression.py) for an example of a decision tree regression model. You can make a decision tree regression model by using the [DecisionTreeRegressor](http://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeRegressor.html) class from the Scikit-Learn library.
 
 ```python
 # Fitting the Decision Tree Regression to the dataset
@@ -172,7 +172,7 @@ How it works:
 * Step 4 - For a new data point, make each one of your Ntrees predict the value of Y for the data point in question. 
            Assign the new data point the average across all the predicted Y values.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/1.%20regression/1.%20non_linear/random_forest_regression.py) for an example of a random forest regression model. You can make this using the [RandomForestRegressor](http://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestRegressor.html) class from the Scikit-Learn library.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/1.%20regression/1.%20non_linear/random_forest_regression.py) for an example of a random forest regression model. You can make this using the [RandomForestRegressor](http://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestRegressor.html) class from the Scikit-Learn library.
 
 ```python
 # Fitting the Random Forest Regression to the dataset

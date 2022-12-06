@@ -33,7 +33,7 @@ Using the ad example from the Multi-Armed Bandit Problem, here is a step by step
 * Step 4 - Confidence Bound shrinks as we are becoming more confident with each prediction. Repeat from Step 2.
 * FIN - One ad is given highest value and is constantly being flagged by algorithm.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/5.%20reinforcement_learning/0.%20upper_confidence_bound.py) for an example of Upper Confidence Bound. 
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/5.%20reinforcement_learning/0.%20upper_confidence_bound.py) for an example of Upper Confidence Bound. 
 
 ```python
 # Implementing UCB
@@ -90,7 +90,7 @@ Using the image below as an example, Thompson Sampling works as the following:
 
 ![Thompson Sampling](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/ml/thompson-sampling.png)
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/5.%20reinforcement_learning/1.%20thompson_sampling.py) for an example of Thompson Sampling.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/5.%20reinforcement_learning/1.%20thompson_sampling.py) for an example of Thompson Sampling.
 
 ```python
 # Implementing Thompson Sampling

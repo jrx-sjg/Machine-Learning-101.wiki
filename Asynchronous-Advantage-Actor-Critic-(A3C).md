@@ -39,7 +39,7 @@ The policy loss helps to improve the agent's behaviour by making them do more of
 ## Long Short-term Memory (LSTM) Layer
 A Long Short-term Memory Layer is a layer within the neural network that allows the agent to have a memory. This allows it to remember what their last few actions and states were. This can either be added before the hidden layer or replace it. This can be used to replace the hidden layer because the LSTM is so powerful that it doesn't require one.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/artificial_intelligence/2.%20a3c/model.py) for an example of an A3C.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/artificial_intelligence/2.%20a3c/model.py) for an example of an A3C.
 
 ```python
 # Making the A3C brain

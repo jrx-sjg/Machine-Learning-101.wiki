@@ -35,7 +35,7 @@ Action Selection Policies revolve around the concept of Exploration vs Exploitat
   (exploitation) with a small probability of the other actions being chosen (exploration). These actions are not chosen at 
   random.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/artificial_intelligence/0.%20deep_q_learning/ai.py) for an example of Deep Q-Learning.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/artificial_intelligence/0.%20deep_q_learning/ai.py) for an example of Deep Q-Learning.
 
 ```python
 # Implementing Deep Q-Learning

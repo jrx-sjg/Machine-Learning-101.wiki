@@ -20,7 +20,7 @@ Blue is the Single Linear Regression, Green is the Logistic Regression.
 
 ![Logistic Regression](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/ml/logistic-regression.png)
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/2.%20classification/0.%20logistic_regression.py) for an example of a logistic regression. To make this use the [LogisticRegression](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html) class from the Scikit-Learn library.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/2.%20classification/0.%20logistic_regression.py) for an example of a logistic regression. To make this use the [LogisticRegression](http://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html) class from the Scikit-Learn library.
 
 ```python
 # Fitting Logistic Regression to the Training set
@@ -44,7 +44,7 @@ This is how it works:
 * Step 4 - Assign the new data point to the category where you counted the most neighbours.
 * FIN - Your model is ready.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/2.%20classification/1.%20k_nearest_neighbors.py) for an example of a K-Nearest Neighbours model. To make this use the [KNeighborsClassifier](http://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html) class from the Scikit-Learn library.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/2.%20classification/1.%20k_nearest_neighbors.py) for an example of a K-Nearest Neighbours model. To make this use the [KNeighborsClassifier](http://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html) class from the Scikit-Learn library.
 
 ```python
 # Fitting Classifier to the Training set
@@ -59,7 +59,7 @@ This uses a Maximum Margin Hyperplane to separate 2 categories of data. This hyp
 
 ![Support Vector Machine](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/ml/svm.png)
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/2.%20classification/2.%20support_vector_machine.py) for an example of an SVM. To make this use the [SVC](http://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html) class from the Scikit-Learn library.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/2.%20classification/2.%20support_vector_machine.py) for an example of an SVM. To make this use the [SVC](http://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html) class from the Scikit-Learn library.
 
 ```python
 # Fitting SVM to the Training set
@@ -81,7 +81,7 @@ There are multiple kernel functions that can be used. Some examples are:
 
 ![Kernel SVM Functions](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/ml/kernel-svm-functions.png)
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/2.%20classification/3.%20kernel_svm.py) for an example of a Kernel SVM. To make this use the [SVC](http://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html) class from the Scikit-Learn library.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/2.%20classification/3.%20kernel_svm.py) for an example of a Kernel SVM. To make this use the [SVC](http://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html) class from the Scikit-Learn library.
 
 ```python
 # Fitting Kernel SVM to the Training set
@@ -111,7 +111,7 @@ How it works:
 * Step 3 – Determine which probability out of category A or category B is higher.
 * Step 4 – New data point gets converted into winning category. 
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/2.%20classification/4.%20naive_bayes.py) for an example of a Naive Bayes model. To make this use the [GaussianNB](http://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.GaussianNB.html) class from the Scikit-Learn library.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/2.%20classification/4.%20naive_bayes.py) for an example of a Naive Bayes model. To make this use the [GaussianNB](http://scikit-learn.org/stable/modules/generated/sklearn.naive_bayes.GaussianNB.html) class from the Scikit-Learn library.
 
 ```python
 # Fitting Naive Bayes to the Training set
@@ -131,7 +131,7 @@ For example we have two variables: age and weight. These are used to predict if 
 
 ![Decision Tree Classification](https://acius.co.uk/wp-content/themes/acius/machine_learning/imgs/ml/decision-tree-classification.png)
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/2.%20classification/5.%20decision_tree_classification.py) for an example of a decision tree classification. To make this use the [DecisionTreeClassifier](http://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html) class from the Scikit-Learn library.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/2.%20classification/5.%20decision_tree_classification.py) for an example of a decision tree classification. To make this use the [DecisionTreeClassifier](http://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html) class from the Scikit-Learn library.
 
 ```python
 # Fitting Decision Tree to the Training set
@@ -151,7 +151,7 @@ How it works:
 * Step 4 - For a new data point, make each one of your Ntrees predict the category to which the data points belong. 
            Assign the new data point the category that wins the majority vote.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/2.%20classification/6.%20random_forest_classification.py) for an example of a random forest classification. To make this use the [RandomForestClassifier](http://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html) class from the Scikit-Learn library.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/2.%20classification/6.%20random_forest_classification.py) for an example of a random forest classification. To make this use the [RandomForestClassifier](http://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html) class from the Scikit-Learn library.
 
 ```python
 # Fitting Random Forest Classification to the Training set

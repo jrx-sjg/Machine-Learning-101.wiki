@@ -14,7 +14,7 @@ Eligibility Tracy is when the agent takes a set of steps, rather than just 1 ste
 
 During the process the agent keeps a trace of eligibility. For example: if there is a step that provides a negative reward, it keeps a track of that step and tries to avoid it.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/artificial_intelligence/1.%20deep_convolutional_q_learning/ai.py) for an example of Deep Convolutional Q-Learning.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/artificial_intelligence/1.%20deep_convolutional_q_learning/ai.py) for an example of Deep Convolutional Q-Learning.
 
 ```python
 # Part 1 - Building the AI

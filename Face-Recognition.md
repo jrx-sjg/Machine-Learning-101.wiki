@@ -77,7 +77,7 @@ If there is a feature, we look for the second one in that sub-window. If it's no
 
 If there is not a set amount of features identified, it will skip the remaining features and will flag this image as a non-face image.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/computer_vision/0.%20face_recognition.py) for an example of face recognition.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/computer_vision/0.%20face_recognition.py) for an example of face recognition.
 
 ```python
 # Defining a function that will do the detections

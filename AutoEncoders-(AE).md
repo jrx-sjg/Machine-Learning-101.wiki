@@ -38,7 +38,7 @@ Steps on training an AutoEncoder:
            to 6 but update the weights only after a batch of observations (Batch Learning).
 * Step 8 - When the whole training set has passed through the ANN, this classes as an epoch. Repeat more epochs.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/deep_learning/1.%20unsupervised_networks/2.%20autoencoders.py) for an example of an AutoEncoder.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/deep_learning/1.%20unsupervised_networks/2.%20autoencoders.py) for an example of an AutoEncoder.
 
 ```python
 # Creating the architecture of the Neural Network

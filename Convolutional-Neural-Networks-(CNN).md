@@ -130,7 +130,7 @@ The function we are going to use (as it's easier to calculate) is:
 
 A Cross-Entropy function is used to calculate the Loss Function and helps to get a neural network to an optimal state. This method is the preferred method for classification. If using regression, you would use Mean Squared Error.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/deep_learning/0.%20supervised_networks/1.%20convolutional_neural_network.py) for an example of a CNN.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/deep_learning/0.%20supervised_networks/1.%20convolutional_neural_network.py) for an example of a CNN.
 
 ```python
 #----------------------------------------

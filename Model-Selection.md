@@ -21,7 +21,7 @@ We run through each iteration using 1 different fold per iteration to test our m
 
 We then take the average from the accuracies of the 10 iterations and compute the standard deviation.
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/7.%20model_selection/grid_search.py) for an example of K-Fold Cross Validation. To make this use the [cross_val_score](http://scikit-learn.org/stable/modules/generated/sklearn.model_selection.cross_val_score.html) class from the Scikit-Learn library.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/7.%20model_selection/grid_search.py) for an example of K-Fold Cross Validation. To make this use the [cross_val_score](http://scikit-learn.org/stable/modules/generated/sklearn.model_selection.cross_val_score.html) class from the Scikit-Learn library.
 
 ```python
 # Applying K-Fold Cross Validation
@@ -36,7 +36,7 @@ This is used to improve our model's performance and helps us identify which hype
 
 This is done by creating a dictionary containing options of lists of hyperparameters for your model and using it with Grid Search to identify which would be the optimal values & parameters for that model. 
 
-See the code [here](https://github.com/Achronus/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/7.%20model_selection/grid_search.py) for an example of Grid Search. To make this use the [GridSearchCV](http://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GridSearchCV.html) class from the Scikit-Learn library.
+See the code [here](https://github.com/jrx-sjg/Machine-Learning-101/blob/master/coding_templates_and_data_files/machine_learning/7.%20model_selection/grid_search.py) for an example of Grid Search. To make this use the [GridSearchCV](http://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GridSearchCV.html) class from the Scikit-Learn library.
 
 ```python
 # Applying Grid Search to find the best model and the best parameters
