@@ -45,10 +45,10 @@ Sometimes our dataset will have empty fields. In order to prevent any errors wit
 
 ```python
 # Import library and class
-from sklearn.preprocessing import Imputer
+from sklearn.impute import SimpleImputer
 
 # Initalize Imputer
-imputer = Imputer(missing_values="NaN", strategy="mean", axis=0)
+imputer = SimpleImputer(missing_values=np.nan, strategy="mean")
 
 # Grab only the columns with the missing data
 imputer = imputer.fit(X[:, 1:3])
@@ -73,23 +73,19 @@ This can be done through the classes [Label Encoding](http://scikit-learn.org/st
 ```python
 # Import library and classes
 from sklearn.preprocessing import LabelEncoder, OneHotEncoder
+from sklearn.compose import ColumnTransformer
 
-# Initalise LabelEncoder for IV
 labelEncoder_X = LabelEncoder()
 
-# Change IV Values to an array of 'label numbers' & add them to X
+#Change Country Values in first column to an array<br> of 'label numbers' & adds them to the X
 X[:, 0] = labelEncoder_X.fit_transform(X[:, 0])
 
-# Use Dummy Encoding: Split the IV into 3 separate columns - only first column
-oneHotEncoder = OneHotEncoder(categorical_features=[0])
+# Splits the Country column into 3 separate columns
+ct = ColumnTransformer([("Country", OneHotEncoder(), [0])], remainder = 'passthrough')
+X = ct.fit_transform(X)
 
-# Dummy Encode IV & convert to array
-X = oneHotEncoder.fit_transform(X).toarray()
-
-# Initalise LabelEncoder for DV
+# Change the Purchase column using LabelEncoder
 labelEncoder_y = LabelEncoder()
-
-# As yes & no responses - don't need to Dummy Encode DV (binary responses)
 y = labelEncoder_y.fit_transform(y)
 ```
 
@@ -112,9 +108,9 @@ Small datasets will not always need to be split.
 
 ```python
 # Import library and function
-from sklearn.cross_validation import train_test_split
+from sklearn.model_selection import train_test_split
 
-# Test set: 20%; Training Set: 80%
+#Make it so that the Test set is 20% and Training set is 80%
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=0)
 ```
 
